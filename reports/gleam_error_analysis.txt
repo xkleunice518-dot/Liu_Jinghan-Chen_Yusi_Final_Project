@@ -1,0 +1,250 @@
+=== SLO ===
+
+Accuracy by true class:
+y_true
+0    0.741667
+1    0.150000
+2    0.150000
+3    0.500000
+
+Mean confidence by correctness:
+correct
+0    0.584563
+1    0.663628
+
+Most confident mistakes:
+ sample_id  y_true  y_pred  confidence
+      1111       3       0    0.967072
+      1075       2       3    0.949535
+      1102       1       0    0.933602
+      1027       0       3    0.929889
+      1080       0       3    0.921454
+      1131       2       3    0.917974
+      1077       2       0    0.908108
+      1002       2       3    0.903548
+       966       2       0    0.896868
+      1032       2       0    0.888488
+       991       1       0    0.883439
+       994       1       0    0.878441
+      1194       2       0    0.868885
+      1065       1       0    0.856558
+      1097       2       3    0.852926
+
+=== Thickness ===
+
+Accuracy by true class:
+y_true
+0    0.800
+1    0.150
+2    0.225
+3    0.700
+
+Mean confidence by correctness:
+correct
+0    0.678269
+1    0.821795
+
+Most confident mistakes:
+ sample_id  y_true  y_pred  confidence
+      1022       2       0    0.998680
+      1016       1       0    0.984113
+      1172       2       0    0.981610
+      1025       1       0    0.980715
+      1053       2       0    0.972591
+      1183       3       2    0.965524
+      1073       0       1    0.962627
+      1196       1       0    0.953369
+      1065       1       2    0.948294
+      1096       2       0    0.944364
+      1104       1       0    0.937405
+       964       2       3    0.921174
+      1187       1       0    0.902701
+      1116       2       0    0.890556
+      1142       0       1    0.887182
+
+=== VF ===
+
+Accuracy by true class:
+y_true
+0    0.883333
+1    0.425000
+2    0.500000
+3    0.775000
+
+Mean confidence by correctness:
+correct
+0    0.783379
+1    0.899351
+
+Most confident mistakes:
+ sample_id  y_true  y_pred  confidence
+      1081       0       1    0.997943
+      1038       0       1    0.995035
+      1120       2       1    0.993379
+      1196       1       0    0.990165
+      1123       0       1    0.989836
+      1199       3       0    0.988860
+      1131       2       1    0.988693
+      1177       0       1    0.986266
+      1033       1       0    0.984947
+      1158       2       1    0.983204
+       969       2       0    0.977021
+      1032       2       0    0.976086
+       995       1       0    0.975198
+       994       1       0    0.972090
+      1192       1       0    0.970975
+
+=== SLO+VF ===
+
+Accuracy by true class:
+y_true
+0    0.875
+1    0.525
+2    0.550
+3    0.825
+
+Mean confidence by correctness:
+correct
+0    0.633825
+1    0.796835
+
+Most confident mistakes:
+ sample_id  y_true  y_pred  confidence
+       985       1       0    0.933487
+       994       1       0    0.894103
+       970       0       1    0.845530
+       991       1       0    0.829511
+      1155       2       0    0.814665
+      1164       0       1    0.813409
+      1094       1       0    0.801166
+      1030       2       0    0.800706
+      1187       1       2    0.794820
+      1038       0       1    0.782471
+      1075       2       1    0.775118
+      1052       3       2    0.753091
+      1089       3       2    0.745583
+       995       1       0    0.731646
+      1047       0       1    0.729082
+
+=== Thickness+VF ===
+
+Accuracy by true class:
+y_true
+0    0.900
+1    0.525
+2    0.450
+3    0.875
+
+Mean confidence by correctness:
+correct
+0    0.582682
+1    0.751417
+
+Most confident mistakes:
+ sample_id  y_true  y_pred  confidence
+      1114       1       0    0.848845
+      1192       1       0    0.841627
+       994       1       0    0.778724
+      1065       1       0    0.745269
+      1199       3       0    0.726860
+      1073       0       1    0.719186
+      1089       3       2    0.714434
+      1056       1       0    0.676441
+      1025       1       0    0.676427
+      1094       1       0    0.663931
+      1196       1       0    0.658917
+      1189       1       0    0.649111
+      1174       1       0    0.644361
+      1173       2       0    0.641607
+      1157       1       0    0.640548
+
+=== Full ===
+
+Accuracy by true class:
+y_true
+0    0.641667
+1    0.525000
+2    0.775000
+3    0.900000
+
+Mean confidence by correctness:
+correct
+0    0.592398
+1    0.731741
+
+Most confident mistakes:
+ sample_id  y_true  y_pred  confidence
+      1089       3       2    0.862731
+      1187       1       2    0.848089
+      1151       1       2    0.834904
+      1179       3       2    0.822991
+      1164       0       1    0.781633
+      1133       0       1    0.732676
+       970       0       1    0.725178
+       969       2       1    0.723671
+      1138       1       2    0.706757
+      1173       2       1    0.704480
+       994       1       0    0.697538
+      1010       1       2    0.693511
+       965       3       2    0.685600
+      1032       2       1    0.681085
+      1060       0       1    0.679782
+
+=== Disagreement analysis: VF vs SLO+VF vs Full ===
+
+Counts:
+VF_correct  SLOVF_correct  Full_correct
+True        True           True            128
+                           False            33
+False       False          False            24
+                           True             22
+            True           True             12
+True        False          False            10
+False       True           False             8
+True        False          True              3
+
+Cases where SLO+VF corrects VF:
+sample_id  y_true  pred_VF  pred_SLO+VF  pred_Full  VF_correct  SLOVF_correct  Full_correct
+      964       2        1            2          2       False           True          True
+      976       1        2            1          2       False           True         False
+      986       0        1            0          1       False           True         False
+      997       3        2            3          3       False           True          True
+     1025       1        0            1          1       False           True          True
+     1033       1        0            1          1       False           True          True
+     1035       0        1            0          1       False           True         False
+     1071       1        0            1          1       False           True          True
+     1081       0        1            0          1       False           True         False
+     1107       1        0            1          2       False           True         False
+     1142       0        1            0          1       False           True         False
+     1147       2        1            2          2       False           True          True
+     1167       3        2            3          3       False           True          True
+     1171       0        1            0          1       False           True         False
+     1172       2        1            2          2       False           True          True
+     1174       1        0            1          1       False           True          True
+     1177       0        1            0          1       False           True         False
+     1189       1        0            1          1       False           True          True
+     1191       0        1            0          0       False           True          True
+     1196       1        0            1          1       False           True          True
+
+Cases where Full corrects SLO+VF:
+sample_id  y_true  pred_VF  pred_SLO+VF  pred_Full  VF_correct  SLOVF_correct  Full_correct
+      966       2        0            1          2       False          False          True
+      975       1        0            0          1       False          False          True
+      985       1        0            0          1       False          False          True
+      995       1        0            0          1       False          False          True
+     1012       0        0            1          0        True          False          True
+     1026       2        1            1          2       False          False          True
+     1036       3        2            2          3       False          False          True
+     1042       1        0            0          1       False          False          True
+     1052       3        2            2          3       False          False          True
+     1054       1        0            0          1       False          False          True
+     1057       2        1            1          2       False          False          True
+     1066       0        1            1          0       False          False          True
+     1075       2        1            1          2       False          False          True
+     1096       2        1            1          2       False          False          True
+     1098       0        1            1          0       False          False          True
+     1102       1        1            0          1        True          False          True
+     1112       2        2            1          2        True          False          True
+     1120       2        1            1          2       False          False          True
+     1121       1        0            0          1       False          False          True
+     1127       1        0            0          1       False          False          True

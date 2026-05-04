@@ -1,0 +1,22 @@
+=== GLEAM ablation analysis ===
+
+        model       modalities  exam_cost  test_accuracy  test_balanced_accuracy  test_macro_f1  test_macro_auroc_ovr  pareto_macro_f1  pareto_balanced_accuracy
+          SLO              slo          1       0.504167                0.385417       0.378278              0.664205             True                      True
+    Thickness        thickness          3       0.579167                0.468750       0.453104              0.751896             True                      True
+SLO+Thickness    slo+thickness          4       0.566667                0.420833       0.429311              0.769441            False                     False
+           VF               vf          5       0.725000                0.645833       0.669007              0.881774             True                      True
+       SLO+VF           slo+vf          6       0.754167                0.693750       0.710627              0.903885             True                      True
+ Thickness+VF     thickness+vf          8       0.758333                0.687500       0.706715              0.909851            False                     False
+         Full slo+thickness+vf          9       0.687500                0.710417       0.693417              0.888292            False                      True
+
+=== Leave-one-modality-out relative to Full ===
+    comparison full_model reduced_model  full_cost  reduced_cost  cost_saved  full_test_accuracy  reduced_test_accuracy  full_minus_reduced_accuracy  full_test_balanced_accuracy  reduced_test_balanced_accuracy  full_minus_reduced_balanced_accuracy  full_test_macro_f1  reduced_test_macro_f1  full_minus_reduced_macro_f1  full_test_macro_auroc_ovr  reduced_test_macro_auroc_ovr  full_minus_reduced_macro_auroc_ovr
+      Drop SLO       Full  Thickness+VF          9             8           1              0.6875               0.758333                    -0.070833                     0.710417                        0.687500                              0.022917            0.693417               0.706715                    -0.013298                   0.888292                      0.909851                           -0.021559
+Drop Thickness       Full        SLO+VF          9             6           3              0.6875               0.754167                    -0.066667                     0.710417                        0.693750                              0.016667            0.693417               0.710627                    -0.017210                   0.888292                      0.903885                           -0.015594
+       Drop VF       Full SLO+Thickness          9             4           5              0.6875               0.566667                     0.120833                     0.710417                        0.420833                              0.289583            0.693417               0.429311                     0.264106                   0.888292                      0.769441                            0.118851
+
+Interpretation notes:
+- VF-only is the strongest single modality in this first baseline.
+- Adding SLO or Thickness to VF improves several metrics.
+- Full fusion is not uniformly best; this is likely a modeling/fusion issue, not evidence that full clinical testing is harmful.
+- The next step is decision-level fusion and selective testing policy.

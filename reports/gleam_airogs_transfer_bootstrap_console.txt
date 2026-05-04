@@ -1,0 +1,16 @@
+                                     comparison            metric  observed_diff    ci_low  ci_high  bootstrap_p_approx  n_boot
+      SLO ResNet50 AIROGS - SLO ResNet50 random          accuracy      -0.033333 -0.104167 0.037500               0.390    2000
+      SLO ResNet50 AIROGS - SLO ResNet50 random balanced_accuracy       0.025000 -0.052114 0.107114               0.512    2000
+      SLO ResNet50 AIROGS - SLO ResNet50 random          macro_f1       0.026318 -0.049138 0.101294               0.482    2000
+      SLO ResNet50 AIROGS - SLO ResNet50 random   macro_auroc_ovr       0.038163 -0.009087 0.085682               0.126    2000
+SLO+VF ResNet50 AIROGS - SLO+VF ResNet50 random          accuracy      -0.012500 -0.066667 0.041667               0.663    2000
+SLO+VF ResNet50 AIROGS - SLO+VF ResNet50 random balanced_accuracy       0.031250 -0.030955 0.094965               0.333    2000
+SLO+VF ResNet50 AIROGS - SLO+VF ResNet50 random          macro_f1       0.012940 -0.045971 0.073770               0.644    2000
+SLO+VF ResNet50 AIROGS - SLO+VF ResNet50 random   macro_auroc_ovr      -0.010059 -0.033752 0.012074               0.405    2000
+    Full ResNet50 AIROGS - Full ResNet50 random          accuracy       0.045833 -0.008333 0.095833               0.101    2000
+    Full ResNet50 AIROGS - Full ResNet50 random balanced_accuracy       0.068750  0.009292 0.130476               0.028    2000
+    Full ResNet50 AIROGS - Full ResNet50 random          macro_f1       0.067501  0.011486 0.128297               0.023    2000
+    Full ResNet50 AIROGS - Full ResNet50 random   macro_auroc_ovr       0.027993  0.004777 0.050174               0.019    2000
+
+Saved: /home/sskw/glaucoma_project/reports/gleam_airogs_transfer_bootstrap.csv
+Saved: /home/sskw/glaucoma_project/reports/gleam_airogs_transfer_bootstrap.txt

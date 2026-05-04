@@ -1,0 +1,42 @@
+=== GLEAM selective testing policy ===
+
+Policy: SLO -> SLO+Thickness -> Full
+Illustrative costs: SLO=1, Thickness=3, VF=5; Full=9
+Selection rule: no feasible policy under tolerance; selected best val macro-F1
+
+Full val macro-F1:  0.7109
+Full test macro-F1: 0.6934
+
+Chosen thresholds: t1=0.9, t2=0.95
+
+Validation policy metrics:
+  accuracy: 0.6916666666666667
+  balanced_accuracy: 0.6791666666666667
+  macro_f1: 0.680369621152064
+  weighted_f1: 0.7061494978018165
+  avg_cost: 6.979166666666667
+  slo_only_rate: 0.0625
+  slo_thickness_rate: 0.30416666666666664
+  full_rate: 0.6333333333333333
+  macro_auroc_ovr: None
+
+Test policy metrics:
+  accuracy: 0.6833333333333333
+  balanced_accuracy: 0.6583333333333333
+  macro_f1: 0.6555865329225239
+  weighted_f1: 0.6955011541069395
+  avg_cost: 6.941666666666666
+  slo_only_rate: 0.075
+  slo_thickness_rate: 0.2916666666666667
+  full_rate: 0.6333333333333333
+  macro_auroc_ovr: None
+
+Interpretation:
+- slo_only_rate is the fraction of cases stopped after fundus/SLO only.
+- slo_thickness_rate is the fraction stopped after adding OCT thickness.
+- full_rate is the fraction requiring all modalities including VF.
+- This is a predictive workflow simulation, not a clinical replacement recommendation.
+
+Saved:
+/home/sskw/glaucoma_project/reports/gleam_policy_val_grid.csv
+/home/sskw/glaucoma_project/reports/gleam_policy_summary.txt

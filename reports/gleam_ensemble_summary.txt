@@ -1,0 +1,7 @@
+              ensemble       modalities  val_accuracy  val_balanced_accuracy  val_macro_f1  val_weighted_f1  val_macro_auroc_ovr  test_accuracy  test_balanced_accuracy  test_macro_f1  test_weighted_f1  test_macro_auroc_ovr
+ensemble_slo_thickness    slo+thickness      0.558333               0.437500      0.410175         0.510487             0.723017       0.570833                0.443750       0.410286          0.522581              0.748264
+       ensemble_slo_vf           slo+vf      0.733333               0.662500      0.678823         0.725986             0.845483       0.720833                0.622917       0.649346          0.708586              0.860149
+ ensemble_thickness_vf     thickness+vf      0.745833               0.660417      0.684086         0.734891             0.874434       0.750000                0.662500       0.683646          0.736067              0.880389
+         ensemble_full slo+thickness+vf      0.725000               0.612500      0.627173         0.692483             0.853774       0.708333                0.600000       0.618875          0.681674              0.876208
+
+Saved: /home/sskw/glaucoma_project/reports/gleam_ensemble_summary.csv

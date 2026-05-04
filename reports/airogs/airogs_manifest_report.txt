@@ -1,0 +1,28 @@
+image_root: /dev/shm/sskw_glaucoma/airogs_images
+label_path: /dev/shm/sskw_glaucoma/airogs_zips/train_labels.csv
+label exists: True
+columns: ['challenge_id', 'class']
+  challenge_id class
+0  TRAIN000000   NRG
+1  TRAIN000001   NRG
+2  TRAIN000002   NRG
+3  TRAIN000003   NRG
+4  TRAIN000004   NRG
+n image files: 101442
+id_col: challenge_id
+label_col: class
+missing image count: 0
+all manifest: /home/sskw/glaucoma_project/manifests/airogs_manifest_all.csv (101442, 6)
+binary manifest: /home/sskw/glaucoma_project/manifests/airogs_manifest_binary.csv (101442, 7)
+binary label counts:
+y_binary      0     1
+split                
+test       9818   327
+train     78537  2616
+val        9817   327
+   image_id  image_stem                                             image_path label_raw  y_binary  has_image split
+TRAIN000000 TRAIN000000 /dev/shm/sskw_glaucoma/airogs_images/0/TRAIN000000.jpg       NRG         0          1 train
+TRAIN000001 TRAIN000001 /dev/shm/sskw_glaucoma/airogs_images/0/TRAIN000001.jpg       NRG         0          1 train
+TRAIN000002 TRAIN000002 /dev/shm/sskw_glaucoma/airogs_images/0/TRAIN000002.jpg       NRG         0          1   val
+TRAIN000003 TRAIN000003 /dev/shm/sskw_glaucoma/airogs_images/0/TRAIN000003.jpg       NRG         0          1 train
+TRAIN000004 TRAIN000004 /dev/shm/sskw_glaucoma/airogs_images/0/TRAIN000004.jpg       NRG         0          1 train

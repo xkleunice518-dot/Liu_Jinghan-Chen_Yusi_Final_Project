@@ -1,0 +1,5 @@
+                               run status  val_accuracy  val_balanced_accuracy  val_macro_f1  val_auroc  test_accuracy  test_balanced_accuracy  test_macro_f1  test_auroc  val_mae  val_rmse   val_r2  test_mae  test_rmse  test_r2
+   harvard_rnflt_glaucoma_resnet18     ok      0.586667               0.617874      0.564280   0.863514       0.653333                0.683983       0.642595    0.887085      NaN       NaN      NaN       NaN        NaN      NaN
+         harvard_rnflt_md_resnet18     ok           NaN                    NaN           NaN        NaN            NaN                     NaN            NaN         NaN 2.778944  3.602802 0.600299  2.576681   3.352781  0.45437
+harvard_rnflt_progression_resnet18     ok      0.703704               0.500000      0.413043   0.745614       0.688312                0.500000       0.407692    0.735063      NaN       NaN      NaN       NaN        NaN      NaN
+Saved: /home/sskw/glaucoma_project/reports/harvard_gdp_summary.txt

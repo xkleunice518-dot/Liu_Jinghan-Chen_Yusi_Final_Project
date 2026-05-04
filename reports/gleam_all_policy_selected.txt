@@ -1,0 +1,28 @@
+=== Selected policy comparison ===
+                          policy                            models  tolerance  thresholds  test_macro_f1  test_balanced_accuracy  test_accuracy  test_avg_cost  test_cost_saving_pct_vs_full  test_macro_f1_drop_vs_full  test_final_stage_rate
+Thickness_to_ThicknessVF_to_Full Thickness -> Thickness+VF -> Full       0.02 0.875,0.575       0.722112                0.710417       0.762500       6.200000                      0.311111                   -0.028695               0.179167
+            SLOThickness_to_Full             SLO+Thickness -> Full       0.02        0.95       0.692855                0.691667       0.708333       7.354167                      0.182870                    0.000562               0.670833
+             VF_to_SLOVF_to_Full              VF -> SLO+VF -> Full       0.02   0.25,0.25       0.669007                0.645833       0.725000       5.000000                      0.444444                    0.024410               0.000000
+       VF_to_ThicknessVF_to_Full        VF -> Thickness+VF -> Full       0.02   0.25,0.25       0.669007                0.645833       0.725000       5.000000                      0.444444                    0.024410               0.000000
+                      VF_to_Full                        VF -> Full       0.02        0.25       0.669007                0.645833       0.725000       5.000000                      0.444444                    0.024410               0.000000
+     SLO_to_SLOThickness_to_Full      SLO -> SLO+Thickness -> Full       0.02    0.9,0.95       0.655587                0.658333       0.683333       6.941667                      0.228704                    0.037830               0.633333
+            SLO_to_SLOVF_to_Full             SLO -> SLO+VF -> Full       0.02  0.775,0.45       0.649957                0.641667       0.716667       4.912500                      0.454167                    0.043460               0.012500
+            SLOThickness_to_Full             SLO+Thickness -> Full       0.04        0.95       0.692855                0.691667       0.708333       7.354167                      0.182870                    0.000562               0.670833
+             VF_to_SLOVF_to_Full              VF -> SLO+VF -> Full       0.04   0.25,0.25       0.669007                0.645833       0.725000       5.000000                      0.444444                    0.024410               0.000000
+       VF_to_ThicknessVF_to_Full        VF -> Thickness+VF -> Full       0.04   0.25,0.25       0.669007                0.645833       0.725000       5.000000                      0.444444                    0.024410               0.000000
+                      VF_to_Full                        VF -> Full       0.04        0.25       0.669007                0.645833       0.725000       5.000000                      0.444444                    0.024410               0.000000
+     SLO_to_SLOThickness_to_Full      SLO -> SLO+Thickness -> Full       0.04  0.875,0.95       0.657950                0.660417       0.687500       6.745833                      0.250463                    0.035467               0.616667
+Thickness_to_ThicknessVF_to_Full Thickness -> Thickness+VF -> Full       0.04  0.775,0.65       0.652624                0.652083       0.712500       5.608333                      0.376852                    0.040793               0.233333
+            SLO_to_SLOVF_to_Full             SLO -> SLO+VF -> Full       0.04   0.725,0.4       0.649268                0.641667       0.716667       4.700000                      0.477778                    0.044149               0.004167
+            SLOThickness_to_Full             SLO+Thickness -> Full       0.06         0.9       0.677316                0.672917       0.704167       6.916667                      0.231481                    0.016101               0.583333
+             VF_to_SLOVF_to_Full              VF -> SLO+VF -> Full       0.06   0.25,0.25       0.669007                0.645833       0.725000       5.000000                      0.444444                    0.024410               0.000000
+       VF_to_ThicknessVF_to_Full        VF -> Thickness+VF -> Full       0.06   0.25,0.25       0.669007                0.645833       0.725000       5.000000                      0.444444                    0.024410               0.000000
+                      VF_to_Full                        VF -> Full       0.06        0.25       0.669007                0.645833       0.725000       5.000000                      0.444444                    0.024410               0.000000
+            SLO_to_SLOVF_to_Full             SLO -> SLO+VF -> Full       0.06     0.7,0.4       0.631385                0.625000       0.700000       4.429167                      0.507870                    0.062032               0.004167
+Thickness_to_ThicknessVF_to_Full Thickness -> Thickness+VF -> Full       0.06 0.775,0.525       0.629503                0.622917       0.704167       5.462500                      0.393056                    0.063914               0.087500
+     SLO_to_SLOThickness_to_Full      SLO -> SLO+Thickness -> Full       0.06     0.8,0.9       0.628279                0.631250       0.679167       5.970833                      0.336574                    0.065139               0.504167
+
+Full model reference:
+  full_val_macro_f1=0.7108986799360277
+  full_test_macro_f1=0.6934170107908388
+  full_cost=9

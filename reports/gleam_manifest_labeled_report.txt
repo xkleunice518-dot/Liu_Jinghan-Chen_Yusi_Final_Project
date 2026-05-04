@@ -1,0 +1,37 @@
+Saved: /home/sskw/glaucoma_project/manifests/gleam_manifest_labeled.csv
+Shape: (1200, 12)
+
+Split counts:
+split
+test     240
+train    720
+val      240
+Name: count, dtype: int64
+
+Label counts by split:
+label    0    1    2    3
+split                    
+test   120   40   40   40
+train  360  120  120  120
+val    120   40   40   40
+
+Completeness:
+has_slo            1200
+has_thickness      1200
+has_vf             1200
+complete_3modal    1200
+dtype: int64
+
+Image size check:
+sample_id: 0001
+  slo_path: (450, 450), RGB
+  thickness_path: (1500, 1040), RGB
+  vf_path: (920, 920), RGB
+sample_id: 0002
+  slo_path: (450, 450), RGB
+  thickness_path: (1500, 1040), RGB
+  vf_path: (920, 920), RGB
+sample_id: 0003
+  slo_path: (450, 450), RGB
+  thickness_path: (1500, 1040), RGB
+  vf_path: (920, 920), RGB

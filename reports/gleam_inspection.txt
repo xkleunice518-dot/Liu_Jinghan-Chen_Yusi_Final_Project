@@ -1,0 +1,121 @@
+PROJECT=/home/sskw/glaucoma_project
+DATA=/home/sskw/data/glaucoma
+GLEAM root=/home/sskw/data/glaucoma/gleam
+
+========== Top-level directories ==========
+/home/sskw/data/glaucoma/gleam/GLEAM
+/home/sskw/data/glaucoma/gleam/gleam-dataset.zip
+
+========== Searching sample directories ==========
+Number of candidate sample dirs: 2880
+
+========== Manifest summary ==========
+has_slo          2640
+has_thickness    2640
+has_vf           2640
+dtype: int64
+Saved manifest: /home/sskw/glaucoma_project/manifests/gleam_manifest_unlabeled.csv
+
+========== First rows ==========
+sample_id                                            sample_dir                                                      slo_path                                                      thickness_path                                                      vf_path  has_slo  has_thickness  has_vf
+     0001 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0001 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0001/SLO.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0001/Thickness.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0001/VF.jpg        1              1       1
+     0002 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0002 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0002/SLO.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0002/Thickness.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0002/VF.jpg        1              1       1
+     0003 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0003 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0003/SLO.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0003/Thickness.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0003/VF.jpg        1              1       1
+     0004 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0004 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0004/SLO.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0004/Thickness.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0004/VF.jpg        1              1       1
+     0005 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0005 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0005/SLO.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0005/Thickness.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0005/VF.jpg        1              1       1
+     0006 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0006 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0006/SLO.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0006/Thickness.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0006/VF.jpg        1              1       1
+     0007 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0007 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0007/SLO.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0007/Thickness.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0007/VF.jpg        1              1       1
+     0008 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0008 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0008/SLO.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0008/Thickness.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0008/VF.jpg        1              1       1
+     0009 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0009 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0009/SLO.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0009/Thickness.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0009/VF.jpg        1              1       1
+     0010 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0010 /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0010/SLO.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0010/Thickness.jpg /home/sskw/data/glaucoma/gleam/GLEAM/all_samples/0010/VF.jpg        1              1       1
+
+========== Check image sizes for first 5 samples ==========
+sample_id=0001
+  slo_path: (450, 450), mode=RGB
+  thickness_path: (1500, 1040), mode=RGB
+  vf_path: (920, 920), mode=RGB
+
+sample_id=0002
+  slo_path: (450, 450), mode=RGB
+  thickness_path: (1500, 1040), mode=RGB
+  vf_path: (920, 920), mode=RGB
+
+sample_id=0003
+  slo_path: (450, 450), mode=RGB
+  thickness_path: (1500, 1040), mode=RGB
+  vf_path: (920, 920), mode=RGB
+
+sample_id=0004
+  slo_path: (450, 450), mode=RGB
+  thickness_path: (1500, 1040), mode=RGB
+  vf_path: (920, 920), mode=RGB
+
+sample_id=0005
+  slo_path: (450, 450), mode=RGB
+  thickness_path: (1500, 1040), mode=RGB
+  vf_path: (920, 920), mode=RGB
+
+========== Searching possible label/split files ==========
+Number of candidate metadata files: 6
+
+--- GLEAM/all_samples_label.csv | 8503 bytes ---
+shape=(1200, 2)
+columns=['ID', 'Label']
+ ID  Label
+  1      2
+  2      0
+  3      1
+  4      0
+  5      2
+
+--- GLEAM/split/testmis_label.csv | 2890 bytes ---
+shape=(240, 2)
+columns=['ID', 'Label']
+      ID  Label
+0961_mis      0
+0962_mis      3
+0963_mis      2
+0964_mis      2
+0965_mis      3
+
+--- GLEAM/split/testsetlabel.csv | 1933 bytes ---
+shape=(240, 2)
+columns=['ID', 'Label']
+ ID  Label
+961      0
+962      3
+963      2
+964      2
+965      3
+
+--- GLEAM/split/trainsetlabel.csv | 4942 bytes ---
+shape=(720, 2)
+columns=['ID', 'Label']
+ ID  Label
+  1      2
+  2      0
+  3      1
+  4      0
+  5      2
+
+--- GLEAM/split/valmis_label.csv | 2890 bytes ---
+shape=(240, 2)
+columns=['ID', 'Label']
+      ID  Label
+0721_mis      3
+0722_mis      2
+0723_mis      0
+0724_mis      0
+0725_mis      3
+
+--- GLEAM/split/valsetlabel.csv | 1690 bytes ---
+shape=(240, 2)
+columns=['ID', 'Label']
+ ID  Label
+721      3
+722      2
+723      0
+724      0
+725      3
+
+Saved label candidate list: /home/sskw/glaucoma_project/reports/gleam_label_candidates.txt

@@ -1,0 +1,42 @@
+Root: /dev/shm/sskw_glaucoma/harvard_gdp
+Unzipped: /dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped
+Exists: True
+
+Top-level dirs:
+/dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/Bscan
+/dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/RNFLT
+
+CSV/TXT/JSON files:
+
+NPZ files:
+n npz: 2000
+/dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/Bscan/data_0001.npz
+  keys: ['bscans']
+  bscans (200, 200, 300) uint8
+/dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/Bscan/data_0002.npz
+  keys: ['bscans']
+  bscans (200, 200, 300) uint8
+/dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/Bscan/data_0003.npz
+  keys: ['bscans']
+  bscans (200, 200, 300) uint8
+/dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/Bscan/data_0004.npz
+  keys: ['bscans']
+  bscans (200, 200, 300) uint8
+/dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/Bscan/data_0005.npz
+  keys: ['bscans']
+  bscans (200, 200, 300) uint8
+/dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/Bscan/data_0006.npz
+  keys: ['bscans']
+  bscans (200, 200, 300) uint8
+/dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/Bscan/data_0007.npz
+  keys: ['bscans']
+  bscans (200, 200, 300) uint8
+/dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/Bscan/data_0008.npz
+  keys: ['bscans']
+  bscans (200, 200, 300) uint8
+/dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/Bscan/data_0009.npz
+  keys: ['bscans']
+  bscans (200, 200, 300) uint8
+/dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/Bscan/data_0010.npz
+  keys: ['bscans']
+  bscans (200, 200, 300) uint8

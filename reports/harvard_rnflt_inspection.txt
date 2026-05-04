@@ -1,0 +1,132 @@
+Root: /dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped
+RNFLT dir: /dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/RNFLT
+Bscan dir: /dev/shm/sskw_glaucoma/harvard_gdp/Dataset/unzipped/Bscan
+RNFLT exists: True
+Bscan exists: True
+n RNFLT: 1000
+n Bscan: 1000
+
+=== First 10 RNFLT files ===
+
+ data_0001.npz
+keys: ['rnflt', 'progression', 'glaucoma', 'md', 'tds', 'age', 'gender', 'race', 'hispanic']
+  rnflt shape= (225, 225) dtype= float64 min= -2.0 max= 157.5
+  progression shape= (6,) dtype= <U1 value= ['0' '0' '0' '0' '0' '1']
+  glaucoma shape= () dtype= int64 min= 1 max= 1
+  md shape= () dtype= float64 min= -10.82 max= -10.82
+  tds shape= (52,) dtype= float64 min= -33.0 max= 2.0
+  age shape= () dtype= float64 min= 73.69 max= 73.69
+  gender shape= () dtype= <U6 value= female
+  race shape= () dtype= <U5 value= White
+  hispanic shape= () dtype= <U2 value= no
+
+ data_0002.npz
+keys: ['rnflt', 'progression', 'glaucoma', 'md', 'tds', 'age', 'gender', 'race', 'hispanic']
+  rnflt shape= (225, 225) dtype= float64 min= -2.0 max= 160.681818181818
+  progression shape= (6,) dtype= <U1 value= ['0' '1' '0' '0' '0' '0']
+  glaucoma shape= () dtype= int64 min= 0 max= 0
+  md shape= () dtype= float64 min= 1.61 max= 1.61
+  tds shape= (52,) dtype= float64 min= 0.0 max= 5.0
+  age shape= () dtype= float64 min= 34.48 max= 34.48
+  gender shape= () dtype= <U6 value= female
+  race shape= () dtype= <U5 value= White
+  hispanic shape= () dtype= <U2 value= no
+
+ data_0003.npz
+keys: ['rnflt', 'progression', 'glaucoma', 'md', 'tds', 'age', 'gender', 'race', 'hispanic']
+  rnflt shape= (225, 225) dtype= float64 min= -2.0 max= 198.863636363636
+  progression shape= (6,) dtype= <U1 value= ['0' '0' '0' '0' '0' '0']
+  glaucoma shape= () dtype= int64 min= 0 max= 0
+  md shape= () dtype= float64 min= 1.85 max= 1.85
+  tds shape= (52,) dtype= float64 min= -3.0 max= 5.0
+  age shape= () dtype= float64 min= 74.49 max= 74.49
+  gender shape= () dtype= <U6 value= female
+  race shape= () dtype= <U5 value= White
+  hispanic shape= () dtype= <U2 value= no
+
+ data_0004.npz
+keys: ['rnflt', 'progression', 'glaucoma', 'md', 'tds', 'age', 'gender', 'race', 'hispanic']
+  rnflt shape= (225, 225) dtype= float64 min= -2.0 max= 248.181818181818
+  progression shape= (6,) dtype= <U1 value= ['0' '0' '0' '0' '0' '0']
+  glaucoma shape= () dtype= int64 min= 0 max= 0
+  md shape= () dtype= float64 min= 0.15 max= 0.15
+  tds shape= (52,) dtype= float64 min= -4.0 max= 3.0
+  age shape= () dtype= float64 min= 35.36 max= 35.36
+  gender shape= () dtype= <U6 value= female
+  race shape= () dtype= <U5 value= White
+  hispanic shape= () dtype= <U2 value= no
+
+ data_0005.npz
+keys: ['rnflt', 'progression', 'glaucoma', 'md', 'tds', 'age', 'gender', 'race', 'hispanic']
+  rnflt shape= (225, 225) dtype= float64 min= -2.0 max= 208.409090909091
+  progression shape= (6,) dtype= <U1 value= ['1' '1' '1' '0' '0' '1']
+  glaucoma shape= () dtype= int64 min= 1 max= 1
+  md shape= () dtype= float64 min= -4.52 max= -4.52
+  tds shape= (52,) dtype= float64 min= -11.0 max= 1.0
+  age shape= () dtype= float64 min= 81.32 max= 81.32
+  gender shape= () dtype= <U6 value= female
+  race shape= () dtype= <U25 value= Black or African American
+  hispanic shape= () dtype= <U2 value= no
+
+ data_0006.npz
+keys: ['rnflt', 'progression', 'glaucoma', 'md', 'tds', 'age', 'gender', 'race', 'hispanic']
+  rnflt shape= (225, 225) dtype= float64 min= -2.0 max= 189.318181818182
+  progression shape= (6,) dtype= <U1 value= ['0' '0' '1' '0' '0' '1']
+  glaucoma shape= () dtype= int64 min= 1 max= 1
+  md shape= () dtype= float64 min= -14.93 max= -14.93
+  tds shape= (52,) dtype= float64 min= -34.0 max= 2.0
+  age shape= () dtype= float64 min= 37.1 max= 37.1
+  gender shape= () dtype= <U6 value= female
+  race shape= () dtype= <U5 value= Asian
+  hispanic shape= () dtype= <U2 value= no
+
+ data_0007.npz
+keys: ['rnflt', 'progression', 'glaucoma', 'md', 'tds', 'age', 'gender', 'race', 'hispanic']
+  rnflt shape= (225, 225) dtype= float64 min= -2.0 max= 257.727272727273
+  progression shape= (6,) dtype= <U1 value= ['0' '0' '0' '0' '0' '0']
+  glaucoma shape= () dtype= int64 min= 1 max= 1
+  md shape= () dtype= float64 min= -3.47 max= -3.47
+  tds shape= (52,) dtype= float64 min= -13.0 max= 0.0
+  age shape= () dtype= float64 min= 56.01 max= 56.01
+  gender shape= () dtype= <U4 value= male
+  race shape= () dtype= <U25 value= Black or African American
+  hispanic shape= () dtype= <U2 value= no
+
+ data_0008.npz
+keys: ['rnflt', 'progression', 'glaucoma', 'md', 'tds', 'age', 'gender', 'race', 'hispanic']
+  rnflt shape= (225, 225) dtype= float64 min= -2.0 max= 252.954545454545
+  progression shape= (6,) dtype= <U1 value= ['0' '0' '0' '0' '0' '0']
+  glaucoma shape= () dtype= int64 min= 0 max= 0
+  md shape= () dtype= float64 min= -0.82 max= -0.82
+  tds shape= (52,) dtype= float64 min= -7.0 max= 2.0
+  age shape= () dtype= float64 min= 53.4 max= 53.4
+  gender shape= () dtype= <U6 value= female
+  race shape= () dtype= <U25 value= Black or African American
+  hispanic shape= () dtype= <U2 value= no
+
+ data_0009.npz
+keys: ['rnflt', 'progression', 'glaucoma', 'md', 'tds', 'age', 'gender', 'race', 'hispanic']
+  rnflt shape= (225, 225) dtype= float64 min= -2.0 max= 291.136363636364
+  progression shape= (6,) dtype= <U1 value= ['0' '0' '0' '0' '0' '1']
+  glaucoma shape= () dtype= int64 min= 0 max= 0
+  md shape= () dtype= float64 min= 0.27 max= 0.27
+  tds shape= (52,) dtype= float64 min= -8.0 max= 3.0
+  age shape= () dtype= float64 min= 63.8 max= 63.8
+  gender shape= () dtype= <U6 value= female
+  race shape= () dtype= <U5 value= White
+  hispanic shape= () dtype= <U2 value= no
+
+ data_0010.npz
+keys: ['rnflt', 'progression', 'glaucoma', 'md', 'tds', 'age', 'gender', 'race', 'hispanic']
+  rnflt shape= (225, 225) dtype= float64 min= -2.0 max= 227.5
+  progression shape= (6,) dtype= <U1 value= ['0' '0' '0' '0' '0' '0']
+  glaucoma shape= () dtype= int64 min= 0 max= 0
+  md shape= () dtype= float64 min= -0.41 max= -0.41
+  tds shape= (52,) dtype= float64 min= -5.0 max= 3.0
+  age shape= () dtype= float64 min= 69.4 max= 69.4
+  gender shape= () dtype= <U6 value= female
+  race shape= () dtype= <U5 value= White
+  hispanic shape= () dtype= <U2 value= no
+
+=== Key count across first 10 files ===
+Counter({'rnflt': 10, 'progression': 10, 'glaucoma': 10, 'md': 10, 'tds': 10, 'age': 10, 'gender': 10, 'race': 10, 'hispanic': 10})

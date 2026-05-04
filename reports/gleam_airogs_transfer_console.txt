@@ -1,0 +1,19 @@
+=== GLEAM AIROGS transfer summary ===
+                 model                              run status  val_accuracy  val_balanced_accuracy  val_macro_f1  val_weighted_f1  val_macro_auroc_ovr  test_accuracy  test_balanced_accuracy  test_macro_f1  test_weighted_f1  test_macro_auroc_ovr
+   SLO ResNet18 random               gleam_slo_resnet18     ok      0.512500               0.377083      0.353266         0.465903             0.630361       0.504167                0.385417       0.378278          0.484865              0.664205
+   SLO ResNet50 random    gleam_slo_resnet50_384_random     ok      0.479167               0.406250      0.382034         0.473030             0.632719       0.525000                0.437500       0.415164          0.519201              0.688365
+   SLO ResNet50 AIROGS    gleam_slo_resnet50_384_airogs     ok      0.520833               0.489583      0.478697         0.534185             0.698948       0.491667                0.462500       0.441483          0.506882              0.726528
+SLO+VF ResNet50 random        gleam_slo_vf_resnet50_384     ok      0.775000               0.729167      0.740005         0.779838             0.906177       0.766667                0.704167       0.716521          0.771233              0.912833
+SLO+VF ResNet50 AIROGS gleam_slo_vf_resnet50_384_airogs     ok      0.737500               0.710417      0.703643         0.742084             0.904872       0.754167                0.735417       0.729460          0.764085              0.902774
+  Full ResNet50 random          gleam_full_resnet50_384     ok      0.720833               0.689583      0.693358         0.732354             0.900274       0.712500                0.656250       0.664566          0.721525              0.891892
+  Full ResNet50 AIROGS   gleam_full_resnet50_384_airogs     ok      0.745833               0.718750      0.720696         0.761166             0.913705       0.758333                0.725000       0.732067          0.768895              0.919885
+
+=== AIROGS minus random-init differences ===
+                                     comparison  diff_accuracy  diff_balanced_accuracy  diff_macro_f1  diff_macro_auroc_ovr
+      SLO ResNet50 AIROGS - SLO ResNet50 random      -0.033333                 0.02500       0.026318              0.038163
+SLO+VF ResNet50 AIROGS - SLO+VF ResNet50 random      -0.012500                 0.03125       0.012940             -0.010059
+    Full ResNet50 AIROGS - Full ResNet50 random       0.045833                 0.06875       0.067501              0.027993
+
+Saved: /home/sskw/glaucoma_project/reports/gleam_airogs_transfer_summary.csv
+Saved: /home/sskw/glaucoma_project/reports/gleam_airogs_transfer_summary.txt
+Saved: /home/sskw/glaucoma_project/reports/gleam_airogs_transfer_differences.csv

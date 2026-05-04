@@ -1,0 +1,16 @@
+          comparison            metric  observed_diff    ci_low   ci_high  bootstrap_p_approx
+         SLO+VF - VF          macro_f1       0.041620 -0.009154  0.093566               0.106
+         SLO+VF - VF balanced_accuracy       0.047917 -0.003908  0.100441               0.072
+         SLO+VF - VF          accuracy       0.029167 -0.016667  0.079167               0.259
+   Thickness+VF - VF          macro_f1       0.037708 -0.020678  0.095307               0.204
+   Thickness+VF - VF balanced_accuracy       0.041667 -0.017162  0.100378               0.163
+   Thickness+VF - VF          accuracy       0.033333 -0.012500  0.079167               0.169
+       Full - SLO+VF          macro_f1      -0.017210 -0.086740  0.047467               0.597
+       Full - SLO+VF balanced_accuracy       0.016667 -0.058446  0.083806               0.671
+       Full - SLO+VF          accuracy      -0.066667 -0.133333 -0.004167               0.041
+ Full - Thickness+VF          macro_f1      -0.013298 -0.084444  0.060487               0.739
+ Full - Thickness+VF balanced_accuracy       0.022917 -0.052978  0.098269               0.512
+ Full - Thickness+VF          accuracy      -0.070833 -0.137500 -0.004167               0.043
+Full - SLO+Thickness          macro_f1       0.264106  0.183955  0.345209               0.000
+Full - SLO+Thickness balanced_accuracy       0.289583  0.208246  0.369977               0.000
+Full - SLO+Thickness          accuracy       0.120833  0.045833  0.200000               0.002
