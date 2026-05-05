@@ -30,10 +30,3 @@ requirements.txt
 ## Data policy
 
 Raw datasets and model weights are not committed to this repository. Download data from the official sources and store them locally under a `data/` directory ignored by git.
-
-## Main submission files
-
-- Project paper: `Cheng_Peng_Mingxia_Li_Final_Project_Paper.pdf`
-- Slides: `Final_Project_Slides.pptx`
-- Video: submitted separately
-- Code & data documentation: this repository
